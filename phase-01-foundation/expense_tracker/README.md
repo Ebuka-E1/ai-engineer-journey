@@ -1,5 +1,11 @@
-# Expense Tracker - Month 1
-Python CLI to add, list and manage expenses. Data saved to expenses.json
-Run: python tracker.py
+expense_tracker
 
-Part of my AI Engineering Roadmap.
+A command-line expense tracker written in plain Python. Expenses are stored in a local expenses.json file.
+
+bash
+python tracker.py add 2500 food lunch at work
+python tracker.py list
+python tracker.py total          # all expenses
+python tracker.py total food     # one category
+
+Practiced: CLI arguments with sys.argv, JSON file storage, input validation, handling a missing or corrupted data file.
